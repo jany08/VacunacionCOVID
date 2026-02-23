@@ -1,0 +1,14 @@
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.exe
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.deps.json
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.runtimeconfig.json
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.dll
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\bin\Debug\net10.0\VacunacionCOVID.pdb
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.AssemblyInfoInputs.cache
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.AssemblyInfo.cs
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.csproj.CoreCompileInputs.cache
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.dll
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\refint\VacunacionCOVID.dll
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.pdb
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\VacunacionCOVID.genruntimeconfig.cache
+C:\Users\USER_HP\source\repos\VacunacionCOVID\VacunacionCOVID\obj\Debug\net10.0\ref\VacunacionCOVID.dll
